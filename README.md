@@ -92,6 +92,40 @@ LifePattern AI uses the `gemini-3-flash-preview` model to:
 - Generate personalized suggestions for improving well-being.
 - Identify unhealthy trends in user behavior.
 
+## 📸 Screenshots
+
+### Figure 1. Login
+![Figure 1. Login](image/login.png)
+Login screen for existing users.
+
+### Figure 2. Register
+![Figure 2. Register](image/register.png)
+Account registration screen for new users.
+
+### Figure 3. Forgot Password
+![Figure 3. Forgot Password](image/forgotpassword.png)
+Password recovery screen.
+
+### Figure 4. Dashboard - Overview
+![Figure 4. Dashboard - Overview](image/dashboard_1.png)
+Dashboard overview with key metrics and summary information.
+
+### Figure 5. Dashboard - Charts
+![Figure 5. Dashboard - Charts](image/dashboard_2.png)
+Dashboard charts for tracking wellness and stress trends.
+
+### Figure 6. Daily Logs
+![Figure 6. Daily Logs](image/Dailylogs.png)
+Daily activity log list screen.
+
+### Figure 7. New Log
+![Figure 7. New Log](image/newLog.png)
+Screen for creating a new activity log entry.
+
+### Figure 8. Settings
+![Figure 8. Settings](image/setting.png)
+Profile and user settings screen.
+
 ---
 
 *Master your routine. Defeat burnout. Reclaim your energy.*
